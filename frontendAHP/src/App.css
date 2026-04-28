@@ -1,0 +1,206 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f1f5f9;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+.app-container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+h1 {
+  text-align: center;
+  color: #0f3b5c;
+  margin-bottom: 30px;
+}
+.step-card {
+  background: white;
+  border-radius: 20px;
+  padding: 20px 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+.step-1 { border-left: 8px solid #3b82f6; }
+.step-2 { border-left: 8px solid #10b981; }
+.step-3 { border-left: 8px solid #f59e0b; }
+.step-4 { border-left: 8px solid #8b5cf6; }
+.step-5 { border-left: 8px solid #ef4444; }
+.step-6 { border-left: 8px solid #06b6d4; }
+.step-7 { border-left: 8px solid #ec489a; }
+
+h2, h3 {
+  margin-top: 0;
+  color: #1e293b;
+}
+.input-group {
+  margin: 15px 0;
+}
+.goal-input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+}
+.section {
+  margin: 20px 0;
+}
+.dynamic-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+}
+.dynamic-row input:first-child {
+  flex: 1;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+}
+.dynamic-row select {
+  padding: 6px;
+  border-radius: 10px;
+}
+.dynamic-row button {
+  width: 30px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.dynamic-row button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+.section > button {
+  margin-top: 5px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.criteria-block {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+.scale-editor {
+  margin-top: 10px;
+  padding-left: 20px;
+  border-left: 2px solid #cbd5e1;
+}
+.scale-row {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0;
+  align-items: center;
+}
+.scale-row input:first-child {
+  flex: 2;
+}
+.scale-row input:nth-child(2) {
+  width: 80px;
+}
+.scale-row button {
+  width: 30px;
+  background: #ef4444;
+}
+.matrix-scroll {
+  overflow-x: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 15px 0;
+}
+th, td {
+  border: 1px solid #e2e8f0;
+  padding: 10px 12px;
+  text-align: center;
+}
+th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+}
+.scores-table input, .pairwise-table input {
+  width: 70px;
+  padding: 6px;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+.badge {
+  font-size: 0.7rem;
+  background: #e2e8f0;
+  padding: 2px 6px;
+  border-radius: 20px;
+  margin-left: 5px;
+}
+.compute-btn {
+  background: #0f3b5c;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 40px;
+  cursor: pointer;
+  width: 100%;
+  margin: 20px 0;
+  transition: background 0.2s;
+}
+.compute-btn:hover:not(:disabled) {
+  background: #1e5a7a;
+}
+.compute-btn:disabled {
+  opacity: 0.6;
+}
+.error-box {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 15px;
+  border-radius: 16px;
+  margin: 20px 0;
+}
+.weights-list, .scores-list {
+  list-style: none;
+  padding: 0;
+}
+.weights-list li, .scores-list li {
+  background: #f1f5f9;
+  margin: 8px 0;
+  padding: 10px 15px;
+  border-radius: 12px;
+}
+.valid {
+  color: #15803d;
+  font-weight: bold;
+  background: #dcfce7;
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+.invalid {
+  color: #b91c1c;
+  font-weight: bold;
+  background: #fee2e2;
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+.best-alternative {
+  background: #dbeafe;
+  padding: 15px;
+  border-radius: 20px;
+  font-size: 1.2rem;
+  text-align: center;
+}
+.info-message {
+  font-style: italic;
+  margin-top: 12px;
+  color: #334155;
+}
